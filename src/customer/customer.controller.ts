@@ -17,7 +17,7 @@ import { CreateCustomerDto } from './customer.dto';
 import { UpdateCustomerDto } from './updatecustomer.dto';
 import { AuthGuard } from '@nestjs/passport';
 
-@Controller(['customer', 'api/customer'])
+@Controller(['customer', 'customer'])
 export class CustomerController {
   constructor(private readonly customerService: CustomerService) {}
 
